@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قناة «الله هو الحي القيوم» | المكتبة الإسلامية الوقفية المجانية</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="المكتبة الرقمية الرسمية لقناة «الله هو الحي القيوم» (@god_is_the_ever_living) — تحميل كتب التسبيح والصلاة على النبي ﷺ وآيات التمكين مجاناً لوجه الله تعالى.">
+  <meta name="keywords" content="الله هو الحي القيوم, god_is_the_ever_living, أنوار الصلاة والسلام, مفاتيح الخير, آيات البركة والفتح والتمكين, كتب إسلامية مجانية, وقف خيري">
+  <meta name="author" content="الله هو الحي القيوم (@god_is_the_ever_living)">
+  <meta property="og:title" content="المكتبة الإسلامية الوقفية | قناة «الله هو الحي القيوم»">
+  <meta property="og:description" content="تحميل كتب إسلامية محكمة في التسبيح والدعاء والصلاة على النبي ﷺ وآيات البركة والتمكين مجاناً.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/cover_anwar.png">
+  <meta name="theme-color" content="#082B23">
+
+  <!-- Google Fonts: Amiri & Noto Naskh & Noto Sans Arabic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========================================================
+       DHIKR ENTRANCE SCREEN (البوابة الأولية لذكر الله العظيم)
+       ======================================================== -->
+  <div class="dhikr-gate-screen" id="dhikrGateScreen" role="dialog" aria-modal="true" aria-labelledby="dhikrTitle">
+    <div class="dhikr-gate-backdrop"></div>
+    
+    <!-- Light Burst Effect Container (انفجار النور عند الضغط) -->
+    <div class="light-burst-effect" id="lightBurst"></div>
+    <div class="particles-container" id="particlesContainer"></div>
+
+    <div class="dhikr-gate-card">
+      <div class="dhikr-frame-outer"></div>
+      <div class="dhikr-frame-inner"></div>
+      <div class="dhikr-corner dhikr-corner-tl"></div>
+      <div class="dhikr-corner dhikr-corner-tr"></div>
+      <div class="dhikr-corner dhikr-corner-bl"></div>
+      <div class="dhikr-corner dhikr-corner-br"></div>
+
+      <div class="dhikr-rosette-top"></div>
+      
+      <div class="dhikr-basmala">بِسْمِ اللَّـهِ الرَّحْمَـٰنِ الرَّحِيمِ</div>
+      
+      <h2 class="dhikr-title" id="dhikrTitle">
+        عَطِّرْ قَلْبَكَ وَلِسَانَكَ بِذِكْرِ اللهِ تَعَالَى
+      </h2>
+      <p class="dhikr-subtitle">
+        قال الله تعالى: ﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾ [الرعد: ٢٨]
+      </p>
+
+      <!-- The 7 Specific Invocations (الأذكار السبعة المحددة بدقة) -->
+      <div class="dhikr-list-container">
+        
+        <div class="dhikr-item">
+          <span class="dhikr-num">١</span>
+          <span class="dhikr-phrase">سُبْحَانَ اللهِ الأَحَدِ الصَّمَدِ</span>
+          <span class="dhikr-sparkle">✦</span>
+        </div>
+
+        <div class="dhikr-item">
+          <span class="dhikr-num">٢</span>
+          <span class="dhikr-phrase">الحَمْدُ للهِ، وَالشُّكْرُ للهِ</span>
+          <span class="dhikr-sparkle">✦</span>
+        </div>
+
+        <div class="dhikr-item">
+          <span class="dhikr-num">٣</span>
+          <span class="dhikr-phrase">لَا إِلَهَ إِلَّا اللهُ، مُحَمَّدٌ رَسُولُ اللهِ</span>
+          <span class="dhikr-sparkle">✦</span>
+        </div>
+
+        <div class="dhikr-item">
+          <span class="dhikr-num">٤</span>
+          <span class="dhikr-phrase">اللهُ أَكْبَرُ</span>
+          <span class="dhikr-sparkle">✦</span>
+        </div>
+
+        <div class="dhikr-item">
+          <span class="dhikr-num">٥</span>
+          <span class="dhikr-phrase">أَسْتَغْفِرُ اللهَ</span>
+          <span class="dhikr-sparkle">✦</span>
+        </div>
+
+        <div class="dhikr-item">
+          <span class="dhikr-num">٦</span>
+          <span class="dhikr-phrase">اللَّهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَى مُحَمَّدٍ وَآلِ مُحَمَّدٍ، الحَبِيبِ المَحْبُوبِ</span>
+          <span class="dhikr-sparkle">✦</span>
+        </div>
+
+        <div class="dhikr-item">
+          <span class="dhikr-num">٧</span>
+          <span class="dhikr-phrase">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ العَلِيِّ العَظِيمِ</span>
+          <span class="dhikr-sparkle">✦</span>
+        </div>
+
+      </div>
+
+      <!-- Radiant Enter Button (زر النور والدخول المبارك) -->
+      <button type="button" class="dhikr-enter-btn" id="dhikrEnterBtn" onclick="triggerLightAndEnter()">
+        <span class="btn-halo"></span>
+        <span class="btn-icon-shine">✨</span>
+        <span class="btn-label">ذَكَرْتُ اللَّهَ تَعَالَى • اِفْتَحِ المَوْقِعَ</span>
+        <span class="btn-icon-shine">✨</span>
+      </button>
+
+      <div class="dhikr-footnote">
+        نَفَعَنَا اللهُ وَإِيَّاكُمْ بِذِكْرِهِ وَطَاعَتِهِ • قَنَاةُ «اللهُ هُوَ الحَيُّ القَيُّوم»
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       TOP NAVIGATION BAR
+       ======================================================== -->
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="brand">
+        <div class="brand-rosette"></div>
+        <div class="brand-info">
+          <span class="brand-title">قَنَاةُ «اللهُ هُوَ الحَيُّ القَيُّوم»</span>
+          <span class="brand-handle">@god_is_the_ever_living</span>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#books" class="nav-link">الكتب المباركة</a>
+        <a href="#about" class="nav-link">عن المكتبة</a>
+        <a href="#waqf" class="nav-link">ميثاق الوقف</a>
+        <a href="#social" class="nav-link">منصاتنا الرسمية</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-reopen-dhikr" onclick="reopenDhikrGate()" title="إعادة فتح صفحة ذكر الله المباركة">
+          <span>📿</span>
+          <span class="btn-text">صفحة ذكر الله</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================
+       HERO SECTION
+       ======================================================== -->
+  <section class="hero-section" id="about">
+    <div class="hero-pattern"></div>
+    <div class="container hero-container">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        مَكْتَبَةٌ دَعْوِيَّةٌ وَقْفِيَّةٌ مَجَّانِيَّةٌ فِي سَبِيلِ اللهِ
+      </div>
+
+      <h1 class="hero-title">
+        مَرْحَبًا بِكُمْ فِي مَكْتَبَةِ<br>
+        <span class="gold-gradient">قَنَاةِ «اللهُ هُوَ الحَيُّ القَيُّوم»</span>
+      </h1>
+      
+      <div class="channel-pill">
+        <span class="pill-prefix">الحساب الرسمي:</span>
+        <span class="pill-handle">@god_is_the_ever_living</span>
+      </div>
+
+      <p class="hero-description">
+        مكتبةٌ إسلاميةٌ مباركة تجمعُ أصحَّ صيغِ الصلاةِ والسلام على النبي ﷺ، ومفاتيحَ التسبيحِ والدعاءِ المستجاب، 
+        وقبساتِ آياتِ البركةِ والفتحِ والتمكينِ المضبوطةِ وفق رواية حفص عن عاصم الموافقة لمصحف المدينة النبوية.
+        <strong>هذه الكتب عملٌ خالصٌ لوجه الله تعالى، متاحةٌ للتحميل المجاني المباشر بلا مقابل وبلا قيود.</strong>
+      </p>
+
+      <!-- تنبيه شرعي صريح ومؤكد في البداية لحظر البيع والتأكيد على ميثاق الوقف -->
+      <div class="hero-waqf-banner">
+        <div class="waqf-banner-header">
+          <span class="waqf-banner-icon">⚖️</span>
+          <span class="waqf-banner-title">تَنْبِيهٌ وَمِيثَاقٌ شَرْعِيٌّ مُؤَكَّدٌ لِكُلِّ زَائِر</span>
+          <span class="waqf-banner-badge">وَقْفٌ لِلَّهِ • مُحَرَّمُ البَيْع</span>
+        </div>
+        
+        <p class="waqf-banner-text">
+          هَذِهِ الكُتُبُ <strong>وَقْفٌ خَيْرِيٌّ خَالِصٌ لِوَجْهِ اللهِ تَعَالَى</strong> وَهِيَ مَجَّانِيَّةٌ تَمَامًا، 
+          و<strong>مُحَرَّمٌ بَيْعُهَا قَطْعًا أَوْ التَّرَبُّحُ مِنْهَا بِأَيِّ شَكْل</strong>، 
+          وَإِنَّ صَاحِبَ العَمَلِ <strong>«لَا يُحِلُّ وَلَا يُسَامِحُ أَمَامَ اللهِ يَوْمَ القِيَامَةِ»</strong> مَنْ يَأْخُذُ أَيَّ كِتَابٍ وَيَبِيعُهُ لِغَيْرِهِ، وَسَيَقْتَصُّ مِنْهُ بَيْنَ يَدَيْ اللهِ تَعَالَى.
+        </p>
+
+        <a href="#waqf" class="btn-waqf-prompt">
+          <span class="prompt-icon">📜</span>
+          <span class="prompt-text"><strong>ضَرُورِيٌّ جِدًّا:</strong> اِضْغَطْ هُنَا لِقِرَاءَةِ مِيثَاقِ الوَقْفِ وَحَظْرِ البَيْعِ كَامِلاً</span>
+          <span class="prompt-arrow">←</span>
+        </a>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#books" class="btn-primary">
+          <span>📥</span>
+          <span>تصفح وحَمِّل الكتب المجانية</span>
+        </a>
+        <a href="#waqf" class="btn-secondary">
+          <span>⚖️</span>
+          <span>ميثاق الوقف وحظر البيع</span>
+        </a>
+      </div>
+
+      <!-- Feature Badges -->
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-num">٣</div>
+          <div class="stat-label">كُتُبٍ مُحْكَمَةٍ كَامِلَة</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <div class="stat-num">٥٨</div>
+          <div class="stat-label">صَفْحَةً بِالضَّبْطِ التَّامّ</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <div class="stat-num">١٠٠٪</div>
+          <div class="stat-label">وَقْفٌ مَجَّانِيٌّ لِوَجْهِ الله</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <div class="stat-num">٠</div>
+          <div class="stat-label">إِعْلَانَاتٍ أَوْ رَوَابِطَ وَهْمِيَّة</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       THE THREE BOOKS SHOWCASE SECTION (عرض الكتب والتحميل المباشر)
+       ======================================================== -->
+  <section class="books-section" id="books">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-rosette"></div>
+        <h2 class="section-title">الكُتُبُ الإِسْلَامِيَّةُ المـُبَارَكَةُ لِلتَّحْمِيلِ المـُبَاشِر</h2>
+        <div class="divider-ornament-center"></div>
+        <p class="section-subtitle">
+          اضغط على زر التحميل لتحصل على نسختك الأصلية (PDF) فائقة الجودة مباشرةً إلى هاتفك أو حاسوبك مجاناً
+        </p>
+      </div>
+
+      <div id="inAppBrowserNotice" class="inapp-notice" hidden>
+        <span class="inapp-icon">📱</span>
+        <span><strong>ملاحظة لزوار متصفح التطبيق:</strong> لحفظ الكتب مباشرة في ملفات هاتفك دون فتحها كمعاينة داخل التطبيق، اضغط على النقاط الثلاث <strong>(⋯)</strong> أعلى الشاشة واختر <strong>«فتح في المتصفح»</strong> ثم اضغط تحميل.</span>
+      </div>
+
+      <div class="books-grid">
+
+        <!-- ================= BOOK 1 ================= -->
+        <article class="book-card">
+          <div class="book-card-border"></div>
+          <div class="book-badge">الكِتَابُ الأَوَّل • ٢٦ صَفْحَة</div>
+          
+          <div class="book-cover-wrapper">
+            <img src="images/cover_anwar.png" alt="غلاف كتاب أنوار الصلاة والسلام على النبي ﷺ" class="book-cover-img" loading="lazy">
+            <div class="cover-overlay">
+              <span class="cover-zoom-hint">نسخة معتمدة مطورة (٢٦ صفحة)</span>
+            </div>
+          </div>
+
+          <div class="book-details">
+            <h3 class="book-title">أَنْوَارُ الصَّلَاةِ وَالسَّلَامِ عَلَى النَّبِيِّ ﷺ</h3>
+            
+            <div class="book-meta">
+              <span class="meta-item">📜 ٢٦ صفحة كاملة</span>
+              <span class="meta-item">📁 4.8 ميجابايت (PDF)</span>
+              <span class="meta-item">✨ صحيح البخاري ومسلم</span>
+            </div>
+
+            <p class="book-desc">
+              كتاب إيماني فريد يجمع أصح الصلوات النبوية الثابتة في صحيحي البخاري ومسلم، مع صيغ إنشائية محكمة مباركة منضبطة بأصول العقيدة والتوحيد الخالص، كل صفحة تفيض بالسكينة والتعظيم لرسول الله ﷺ.
+            </p>
+
+            <ul class="book-highlights">
+              <li>الصلاة الإبراهيمية الثابتة مع التوثيق العلمي الدقيق</li>
+              <li>صيغ ثلاثية منسقة لكل صفحة لمضاعفة الأجر والثواب</li>
+              <li>دعاء مسك الختام لخيري الدنيا والآخرة والنجاة من النار</li>
+              <li>خط مكبر عريض (17pt) واضح ومريح للقراءة على الهواتف</li>
+            </ul>
+
+            <div class="book-buttons">
+              <a href="books/anwar_al_salawat.pdf" download="أنوار_الصلاة_والسلام_على_النبي_ﷺ.pdf" onclick="return downloadBook('books/anwar_al_salawat.pdf', 'أنوار_الصلاة_والسلام_على_النبي_ﷺ.pdf', event)" class="btn-download" title="تحميل ملف PDF مباشرة وحفظه في جهازك">
+                <span class="btn-icon">📥</span>
+                <span class="btn-text">تحميل الكتاب الآن (PDF)</span>
+              </a>
+              <a href="books/anwar_al_salawat.pdf" target="_blank" rel="noopener" class="btn-preview" title="فتح الكتاب وتصفحه للقراءة المباشرة">
+                <span class="btn-icon">👁️</span>
+                <span class="btn-text">تصفح وقراءة</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================= BOOK 2 ================= -->
+        <article class="book-card featured-card">
+          <div class="featured-ribbon">الإِصْدَارُ المـُوَسَّع</div>
+          <div class="book-card-border"></div>
+          <div class="book-badge">الكِتَابُ الثَّانِي • ٢١ صَفْحَة</div>
+          
+          <div class="book-cover-wrapper">
+            <img src="images/cover_mafatih.png" alt="غلاف كتاب مفاتيح الخير في التسبيح والدعاء" class="book-cover-img" loading="lazy">
+            <div class="cover-overlay">
+              <span class="cover-zoom-hint">الإصدار الموسع الشامل (٢١ صفحة)</span>
+            </div>
+          </div>
+
+          <div class="book-details">
+            <h3 class="book-title">مَفَاتِيحُ الخَيْرِ: فِي التَّسْبِيحِ وَالدُّعَاءِ</h3>
+            
+            <div class="book-meta">
+              <span class="meta-item">📜 ٢١ صفحة كاملة</span>
+              <span class="meta-item">📁 2.4 ميجابايت (PDF)</span>
+              <span class="meta-item">✨ الصحاح والسنن المعتمدة</span>
+            </div>
+
+            <p class="book-desc">
+              الدليل الشامل للمسلم في خيري الدنيا والآخرة، يجمع بين التسبيح والتقديس وأصح الأدعية النبوية لطلب الحكمة، الفطنة، الفقه، العلم العظيم، التمكين، الغنى الواسع الحلال، وحسن الخاتمة.
+            </p>
+
+            <ul class="book-highlights">
+              <li>سيد الاستغفار وتسبيح ذي النون وتفريج الكروب والهموم</li>
+              <li>أدعية الحكمة والفطنة ورجاحة العقل وسداد الرأي والتدبير</li>
+              <li>أدعية التمكين والملك العادل والغنى الحلال وبركة الرزق</li>
+              <li>فقرة «ثَمَرَةٌ وَبَيَان» في كل صفحة دعاء (من ص ٣ إلى ٢٠) لربط الدعاء بالعمل</li>
+            </ul>
+
+            <div class="book-buttons">
+              <a href="books/mafatih_al_khayr.pdf" download="مفاتيح_الخير_في_التسبيح_والدعاء.pdf" onclick="return downloadBook('books/mafatih_al_khayr.pdf', 'مفاتيح_الخير_في_التسبيح_والدعاء.pdf', event)" class="btn-download" title="تحميل ملف PDF مباشرة وحفظه في جهازك">
+                <span class="btn-icon">📥</span>
+                <span class="btn-text">تحميل الكتاب الآن (PDF)</span>
+              </a>
+              <a href="books/mafatih_al_khayr.pdf" target="_blank" rel="noopener" class="btn-preview" title="فتح الكتاب وتصفحه للقراءة المباشرة">
+                <span class="btn-icon">👁️</span>
+                <span class="btn-text">تصفح وقراءة</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================= BOOK 3 ================= -->
+        <article class="book-card">
+          <div class="book-card-border"></div>
+          <div class="book-badge">الكِتَابُ الثَّالِث • ١١ صَفْحَة</div>
+          
+          <div class="book-cover-wrapper">
+            <img src="images/cover_tamkeen.png" alt="غلاف كتاب آيات البركة والفتح والتمكين" class="book-cover-img" loading="lazy">
+            <div class="cover-overlay">
+              <span class="cover-zoom-hint">برسم مصحف المدينة (١١ صفحة)</span>
+            </div>
+          </div>
+
+          <div class="book-details">
+            <h3 class="book-title">آيَاتُ البَرَكَةِ وَالفَتْحِ وَالتَّمْكِينِ</h3>
+            
+            <div class="book-meta">
+              <span class="meta-item">📜 ١١ صفحة كاملة</span>
+              <span class="meta-item">📁 1.3 ميجابايت (PDF)</span>
+              <span class="meta-item">✨ القرآن الكريم المحكم</span>
+            </div>
+
+            <p class="book-desc">
+              مجموع قرآني كريم مضبوط وفق رواية حفص عن عاصم الموافقة لمصحف المدينة النبوية؛ يجمع آيات الرزق، التيسير، الفتح المبين، الحكمة، الهيبة، تمام العافية، والتحصين من العين والسحر والمس.
+            </p>
+
+            <ul class="book-highlights">
+              <li>آيات قرآنية محكمة مضبوطة برواية حفص عن عاصم</li>
+              <li>آيات استنزال البركة وسعة الرزق والعزة والتمكين والقبول</li>
+              <li>آيات الرقية الشرعية وحرق كيد السحر ودحر العين والحسد</li>
+              <li>خلفية زمردية ملكية خالية من أي نجوم مريحة للقراءة بالخارج</li>
+            </ul>
+
+            <div class="book-buttons">
+              <a href="books/ayat_al_tamkeen.pdf" download="آيات_البركة_والفتح_والتمكين.pdf" onclick="return downloadBook('books/ayat_al_tamkeen.pdf', 'آيات_البركة_والفتح_والتمكين.pdf', event)" class="btn-download" title="تحميل ملف PDF مباشرة وحفظه في جهازك">
+                <span class="btn-icon">📥</span>
+                <span class="btn-text">تحميل الكتاب الآن (PDF)</span>
+              </a>
+              <a href="books/ayat_al_tamkeen.pdf" target="_blank" rel="noopener" class="btn-preview" title="فتح الكتاب وتصفحه للقراءة المباشرة">
+                <span class="btn-icon">👁️</span>
+                <span class="btn-text">تصفح وقراءة</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       WAQF CHARTER & STRICT BAN ON SELLING (ميثاق الوقف وحظر البيع)
+       ======================================================== -->
+  <section class="waqf-section" id="waqf">
+    <div class="container">
+      <div class="waqf-card">
+        <div class="waqf-frame-outer"></div>
+        <div class="waqf-frame-inner"></div>
+
+        <div class="waqf-header">
+          <div class="waqf-seal">⚖️</div>
+          <h2 class="waqf-title">مِيثَاقُ الوَقْفِ الخَيْرِيِّ وَحُرْمَةُ البَيْعِ وَالتَّرَبُّحِ</h2>
+          <div class="waqf-badge">وَقْفٌ خَالِصٌ لِوَجْهِ اللهِ تَعَالَى</div>
+        </div>
+
+        <div class="waqf-content">
+          <div class="waqf-quote">
+            «نُعْلِنُ أَمَامَ اللهِ تَعَالَى أَنَّ كُتُبَنَا هَذِهِ جَمِيعَهَا جُعِلَتْ <strong>وَقْفًا خَيْرِيًّا مَجَّانِيًّا خَالِصًا لِوَجْهِهِ الكَرِيمِ</strong>، 
+            يَبْتَغِي بِهَا صَاحِبُ العَمَلِ الأَجْرَ وَالثَّوَابَ وَنَفْعَ الأُمَّةِ الإِسْلَامِيَّةِ فِي شَتَّى بِقَاعِ الأَرْضِ.»
+          </div>
+
+          <div class="waqf-terms-grid">
+            <div class="term-box permitted">
+              <div class="term-icon">✅</div>
+              <h3 class="term-title">المـَأْذُونُ بِهِ شَرْعًا:</h3>
+              <ul class="term-list">
+                <li>التحميل المجاني لجميع الكتب دون أي قيد أو شرط.</li>
+                <li>القراءة والحفظ والمدارسة الشخصية في البيوت والمساجد.</li>
+                <li>إهداؤها ومشاركتها مع الأهل والأصدقاء لوجه الله تعالى.</li>
+                <li>نشر روابط الموقع والكتب في المجموعات والمنصات الدعوية ليعم النفع.</li>
+              </ul>
+            </div>
+
+            <div class="term-box prohibited">
+              <div class="term-icon">⛔</div>
+              <h3 class="term-title">المـُحَرَّمُ وَالمـَحْظُورُ قَطْعًا:</h3>
+              <ul class="term-list">
+                <li><strong>يُحظر حظرًا قاطعًا بيع أي كتاب</strong> من هذه الكتب أو بيع جزء منه.</li>
+                <li>يُمنع المتاجرة بها أو التربح منها بأي وسيلة مادية مباشرة أو غير مباشرة.</li>
+                <li>يُحظر وضعها خلف جدران دفع أو اشتراكات مدفوعة أو إعلانات ربحية مزعجة.</li>
+                <li>يُمنع تعديل النصوص أو حذف أسماء القناة وحقوق الوقف الموثقة.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- The Final Solemn Declaration -->
+          <div class="waqf-warning-banner">
+            <div class="warning-seal">⚠️ إِبْرَاءُ الذِّمَّةِ وَالمـُقَاصَّةُ يَوْمَ القِيَامَةِ:</div>
+            <p class="warning-paragraph">
+              <strong>«إِنَّنَا لَا نُسَامِحُ وَلَا نُحِلُّ أَيَّ شَخْصٍ أَوْ جِهَةٍ تَقُومُ بِبَيْعِ كُتُبِنَا هَذِهِ أَوْ التَّرَبُّحِ مِنْهَا، 
+              وَإِنَّنَا سَنَقْتَصُّ مِنْ كُلِّ مَنْ بَاعَهَا بَيْنَ يَدَيِ اللهِ تَعَالَى يَوْمَ القِيَامَةِ حِينَ تَجْتَمِعُ الخُصُومُ عِنْدَ قَاضِي القُضَاةِ عَزَّ وَجَلَّ، 
+              وَقَدْ أَعْذَرَ مَنْ أَنْذَرَ.»</strong>
+            </p>
+            <div class="warning-sign">
+              قَنَاةُ «اللهُ هُوَ الحَيُّ القَيُّوم» (@god_is_the_ever_living)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SOCIAL MEDIA CHANNELS SECTION (منصات التواصل الاجتماعي الرسمية الثمانية)
+       ======================================================== -->
+  <section class="social-section" id="social">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-rosette"></div>
+        <h2 class="section-title">قَنَوَاتُنَا وَحِسَابَاتُنَا الرَّسْمِيَّةُ الثَّمَانِيَة</h2>
+        <div class="divider-ornament-center"></div>
+        <p class="section-subtitle">
+          تابعوا حساباتنا الرسمية على مختلف المنصات ليصلكم جديد المقاطع الإيمانية والتذكير بالله والأدعية المباركة
+        </p>
+      </div>
+
+      <div class="social-grid">
+
+        <!-- 1. TikTok -->
+        <a href="https://www.tiktok.com/@god_is_the_ever_living" target="_blank" rel="noopener noreferrer" class="social-card tiktok-card">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.4a6.33 6.33 0 0 0-.86-.06A6.34 6.34 0 0 0 3 15.68a6.34 6.34 0 0 0 10.82 4.49 6.29 6.29 0 0 0 1.86-4.5V8.58a8.28 8.28 0 0 0 4.84 1.56V6.69h-.93z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">تيك توك • TikTok</span>
+            <span class="social-name">الله هو الحي القيوم</span>
+            <span class="social-handle">@god_is_the_ever_living</span>
+          </div>
+          <div class="social-arrow">←</div>
+        </a>
+
+        <!-- 2. Instagram -->
+        <a href="https://www.instagram.com/god_is_the_ever_living" target="_blank" rel="noopener noreferrer" class="social-card instagram-card">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">إنستغرام • Instagram</span>
+            <span class="social-name">الله هو الحي القيوم</span>
+            <span class="social-handle">@god_is_the_ever_living</span>
+          </div>
+          <div class="social-arrow">←</div>
+        </a>
+
+        <!-- 3. Threads -->
+        <a href="https://www.threads.com/@god_is_the_ever_living" target="_blank" rel="noopener noreferrer" class="social-card threads-card">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M12.186 24h-.007c-3.581-.026-6.335-1.222-8.186-3.557C2.186 18.163 1.25 15.018 1.21 11.085c.041-3.933.977-7.078 2.784-9.358C5.845-.609 8.599.026 12.179 0h.014c3.605.026 6.386 1.229 8.267 3.576 1.761 2.197 2.684 5.253 2.744 9.083v.875h-3.414v-.861c-.053-3.136-.753-5.556-2.083-7.19-1.393-1.714-3.489-2.585-6.23-2.585-2.73 0-4.819.867-6.208 2.576C3.957 7.098 3.27 9.508 3.224 12.63c.046 3.123.733 5.533 2.045 7.157 1.389 1.709 3.478 2.576 6.208 2.576 3.121 0 5.483-1.127 7.039-3.348l2.67 2.094C19.141 23.46 16.035 24 12.186 24zm4.18-12.015c-.078-1.579-.607-2.883-1.573-3.876-.967-.992-2.285-1.496-3.918-1.496-1.632 0-2.951.504-3.918 1.496-.966.993-1.495 2.297-1.573 3.876h10.982z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">ثريدز • Threads</span>
+            <span class="social-name">الله هو الحي القيوم</span>
+            <span class="social-handle">@god_is_the_ever_living</span>
+          </div>
+          <div class="social-arrow">←</div>
+        </a>
+
+        <!-- 4. YouTube -->
+        <a href="https://youtube.com/@chouaib16571" target="_blank" rel="noopener noreferrer" class="social-card youtube-card">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">يوتيوب • YouTube</span>
+            <span class="social-name">قناة المقاطع الإيمانية</span>
+            <span class="social-handle">@chouaib16571</span>
+          </div>
+          <div class="social-arrow">←</div>
+        </a>
+
+        <!-- 5. Snapchat -->
+        <a href="https://www.snapchat.com/add/light_16571" target="_blank" rel="noopener noreferrer" class="social-card snapchat-card">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M12.003 2c-3.59 0-6.104 2.684-6.104 5.992 0 .894.183 1.954.512 2.766-.641.139-1.378.43-1.637.954-.258.522.046 1.05.394 1.349.348.298.814.346 1.258.379.039.261.121.579.255.939-.49.191-1.464.63-1.574 1.385-.098.675.431 1.077 1.036 1.334.821.349 1.831.332 2.584.288.583.987 1.578 1.439 3.276 1.439 1.698 0 2.693-.452 3.276-1.439.753.044 1.763.061 2.584-.288.605-.257 1.134-.659 1.036-1.334-.11-.755-1.084-1.194-1.574-1.385.134-.36.216-.678.255-.939.444-.033.91-.081 1.258-.379.348-.299.652-.827.394-1.349-.259-.524-.996-.815-1.637-.954.329-.812.512-1.872.512-2.766C18.107 4.684 15.593 2 12.003 2z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">سناب شات • Snapchat</span>
+            <span class="social-name">حساب التذكير والخواطر</span>
+            <span class="social-handle">light_16571</span>
+          </div>
+          <div class="social-arrow">←</div>
+        </a>
+
+        <!-- 6. X (Twitter) -->
+        <a href="https://x.com/Light16571" target="_blank" rel="noopener noreferrer" class="social-card x-card">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">إكس (تويتر) • X</span>
+            <span class="social-name">حساب الأدعية والتغريدات</span>
+            <span class="social-handle">@Light16571</span>
+          </div>
+          <div class="social-arrow">←</div>
+        </a>
+
+        <!-- 7. Pinterest -->
+        <a href="https://pin.it/5jR7LNUHk" target="_blank" rel="noopener noreferrer" class="social-card pinterest-card">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.293 1.199-.334 1.369-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">بينتيريست • Pinterest</span>
+            <span class="social-name">لوحات الآيات والأذكار</span>
+            <span class="social-handle">pin.it/5jR7LNUHk</span>
+          </div>
+          <div class="social-arrow">←</div>
+        </a>
+
+        <!-- 8. Tumblr -->
+        <a href="https://www.tumblr.com/light571" target="_blank" rel="noopener noreferrer" class="social-card tumblr-card">
+          <div class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M14.563 24c-5.111 0-7.795-3.08-7.795-7.766V10.28H4.28V6.985C7.29 5.86 8.94 3.09 9.17.02h3.49v6.52h4.54v3.74h-4.54v5.67c0 2.45.97 3.51 3.07 3.51.78 0 1.63-.12 2.27-.37V23c-1.02.66-2.34 1-3.44 1z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">تمبلر • Tumblr</span>
+            <span class="social-name">مدونة الخواطر الإيمانية</span>
+            <span class="social-handle">light571</span>
+          </div>
+          <div class="social-arrow">←</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       FOOTER (التذييل والختام)
+       ======================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-title">قَنَاةُ «اللهُ هُوَ الحَيُّ القَيُّوم»</div>
+          <div class="brand-handle">@god_is_the_ever_living</div>
+          <p class="footer-summary">
+            مكتبة إسلامية وقفية خالصة لنشر الخير والعلم النافع بالقرآن العظيم وصحيح السنة النبوية، مجانية لكل مسلم.
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">روابط سريعة</h4>
+          <ul class="footer-nav">
+            <li><a href="#dhikrGateScreen" onclick="reopenDhikrGate(); return false;">📿 صفحة ذكر الله</a></li>
+            <li><a href="#books">📚 الكتب المجانية الثلاثة</a></li>
+            <li><a href="#waqf">⚖️ ميثاق الوقف وحظر البيع</a></li>
+            <li><a href="#social">🌐 منصاتنا الرسمية الثمانية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-supplication">
+          <h4 class="footer-heading">دُعَاءٌ مُبَارَك</h4>
+          <p class="supplication-text">
+            «اللَّهُمَّ اجْعَلْ هَذَا العَمَلَ خَالِصًا لِوَجْهِكَ الكَرِيمِ، وَانْفَعْ بِهِ مَنْ قَرَأَهُ وَنَشَرَهُ وَدَعَا إِلَيْهِ، وَاجْعَلْهُ نُورًا وَبَرَكَةً لَنَا وَلِوَالِدَيْنَا وَلِعُمُومِ المُسْلِمِينَ.»
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="copyright-line">
+          جَمِيعُ الحُقُوقِ مَحْفُوظَةٌ لِقَنَاةِ: <strong>«اللهُ هُوَ الحَيُّ القَيُّوم»</strong> (@god_is_the_ever_living) © 2026
+        </div>
+        <div class="waqf-pill-footer">
+          وَقْفٌ خَيْرِيٌّ فِي سَبِيلِ اللهِ تَعَالَى • يُحْظَرُ البَيْعُ قَطْعًا
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

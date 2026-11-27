@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3E2B3" />
+      <stop offset="50%" stop-color="#D5B66B" />
+      <stop offset="100%" stop-color="#9C7938" />
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#goldGrad)">
+    <!-- Outer corner lines matching exactly the frame at 0,0 -->
+    <path d="M 0 58 L 0 0 L 58 0" stroke-width="1.5" />
+    <path d="M 5 52 L 5 5 L 52 5" stroke-width="0.8" />
+    <!-- Geometric interlacing -->
+    <path d="M 0 18 C 12 18 18 12 18 0" stroke-width="1" />
+    <path d="M 0 32 C 22 32 32 22 32 0" stroke-width="1" />
+    <!-- Rosette petal in corner -->
+    <circle cx="15" cy="15" r="3.2" fill="url(#goldGrad)" stroke="none" />
+    <circle cx="26" cy="11" r="1.6" fill="url(#goldGrad)" stroke="none" />
+    <circle cx="11" cy="26" r="1.6" fill="url(#goldGrad)" stroke="none" />
+    <!-- Arabesque spiral tip -->
+    <path d="M 5 42 Q 18 42 26 26 Q 42 18 42 5" stroke-width="0.9" />
+  </g>
+</svg>

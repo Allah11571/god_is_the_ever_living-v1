@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <style>
+      .pat { fill: none; stroke: #D5B66B; stroke-width: 0.75; stroke-opacity: 0.08; }
+      .pat-thick { fill: none; stroke: #D5B66B; stroke-width: 1.2; stroke-opacity: 0.12; }
+      .dot { fill: #D5B66B; fill-opacity: 0.15; }
+    </style>
+  </defs>
+  <!-- Center 8-pointed star -->
+  <g transform="translate(60,60)">
+    <polygon class="pat" points="0,-25 7,-7 25,0 7,7 0,25 -7,7 -25,0 -7,-7" />
+    <polygon class="pat" points="0,-25 7,-7 25,0 7,7 0,25 -7,7 -25,0 -7,-7" transform="rotate(45)" />
+    <circle class="pat-thick" r="32" />
+    <circle class="pat" r="15" />
+    <circle class="dot" r="2.5" />
+    <!-- Interlacing diagonals -->
+    <line class="pat" x1="-45" y1="-45" x2="45" y2="45" />
+    <line class="pat" x1="-45" y1="45" x2="45" y2="-45" />
+    <line class="pat" x1="-60" y1="0" x2="60" y2="0" />
+    <line class="pat" x1="0" y1="-60" x2="0" y2="60" />
+  </g>
+  <!-- Corner quarter rosettes -->
+  <g transform="translate(0,0)">
+    <circle class="pat-thick" r="22" />
+    <polygon class="pat" points="0,0 16,5 20,20 5,16" />
+  </g>
+  <g transform="translate(120,0)">
+    <circle class="pat-thick" r="22" />
+    <polygon class="pat" points="0,0 -16,5 -20,20 -5,16" />
+  </g>
+  <g transform="translate(0,120)">
+    <circle class="pat-thick" r="22" />
+    <polygon class="pat" points="0,0 16,-5 20,-20 5,-16" />
+  </g>
+  <g transform="translate(120,120)">
+    <circle class="pat-thick" r="22" />
+    <polygon class="pat" points="0,0 -16,-5 -20,-20 -5,-16" />
+  </g>
+</svg>

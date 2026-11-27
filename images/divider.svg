@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="30" viewBox="0 0 300 30">
+  <defs>
+    <linearGradient id="divGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D5B66B" stop-opacity="0" />
+      <stop offset="25%" stop-color="#D5B66B" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#F3E2B3" stop-opacity="1" />
+      <stop offset="75%" stop-color="#D5B66B" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#D5B66B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <!-- Center 8-pointed star -->
+  <g transform="translate(150, 15)">
+    <polygon points="0,-9 2.5,-2.5 9,0 2.5,2.5 0,9 -2.5,2.5 -9,0 -2.5,-2.5" fill="#D5B66B" />
+    <polygon points="0,-9 2.5,-2.5 9,0 2.5,2.5 0,9 -2.5,2.5 -9,0 -2.5,-2.5" fill="#F3E2B3" transform="rotate(45)" opacity="0.85" />
+    <circle r="2.2" fill="#082B23" />
+    <circle r="1" fill="#F3E2B3" />
+  </g>
+  <!-- Flanking lines and flourishes -->
+  <line x1="20" y1="15" x2="135" y2="15" stroke="url(#divGold)" stroke-width="1" />
+  <line x1="165" y1="15" x2="280" y2="15" stroke="url(#divGold)" stroke-width="1" />
+  <!-- Small side diamonds -->
+  <polygon points="120,15 125,12.5 130,15 125,17.5" fill="#D5B66B" />
+  <polygon points="170,15 175,12.5 180,15 175,17.5" fill="#D5B66B" />
+  <circle cx="80" cy="15" r="1.5" fill="#D5B66B" opacity="0.7" />
+  <circle cx="220" cy="15" r="1.5" fill="#D5B66B" opacity="0.7" />
+</svg>
